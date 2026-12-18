@@ -1,0 +1,11 @@
+# robots.txt — Contrôle l'indexation par les moteurs de recherche
+# Placez ce fichier dans le dossier /public/ de votre projet Vite
+
+User-agent: *
+Allow: /
+
+# Empêcher l'indexation des pages internes si elles existent
+# Disallow: /admin/
+# Disallow: /api/
+
+Sitemap: https://first-experience-club.netlify.app/sitemap.xml
